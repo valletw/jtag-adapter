@@ -3,6 +3,8 @@
 This project provide SWD/JTAG adaptation between different type of connector to
 support multiple probe with standard and custom pinout on a board under test.
 
+![Board](img/board-v1.0.0.jpg)
+
 ## Hardware
 
 The board is composed of multiple connectors interconnected between each others
@@ -76,3 +78,18 @@ Confirm Parts Placement | Yes
 Verify "pick & place" orientations and positions on the web viewer
 
 *Note: All options have not been detail here, keep default value.*
+
+## Usage
+
+### Debug custom board with Black Magic Probe
+
+Connect a custom board SWD (`SWDIO + SWDCLK + RST + Vref + GND`) with a
+[Black Magic Probe](https://black-magic.org/) for debugging.
+
+![Usage JTAG-BMP](img/board-jtag-bmp.jpg)
+
+### VCOM exchange
+
+Connect a custom board UART (`RX + TX + GND`) with the integrated USB-UART bridge.
+
+![Usage VCOM](img/board-vcom.jpg)
